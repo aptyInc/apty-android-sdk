@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>ai.apty</groupId>
+  <artifactId>quickjs-wrapper-android</artifactId>
+  <version>3.2.3</version>
+  <packaging>aar</packaging>
+  <name>QuickJS Wrapper (Apty repack)</name>
+  <description>Repack of wang.harlon.quickjs:wrapper-android:3.2.3 (SHA-256 b1d0c550818f07e411b6e6f0eb21b28d83ed2e227d6129395be9e5a2167f4f0c) without its test assets and with keep rules limited to com.whl.quickjs.**; native code byte-identical. See META-INF/APTY-REPACK.txt.</description>
+  <url>https://github.com/HarlonWang/quickjs-wrapper</url>
+  <licenses>
+    <license>
+      <name>The Apache License, Version 2.0</name>
+      <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <scm>
+    <connection>scm:git:git://github.com/HarlonWang/quickjs-wrapper.git</connection>
+    <url>https://github.com/HarlonWang/quickjs-wrapper</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>wang.harlon.quickjs</groupId>
+      <artifactId>wrapper-java</artifactId>
+      <version>3.2.3</version>
+      <scope>compile</scope>
+    </dependency>
+  </dependencies>
+</project>

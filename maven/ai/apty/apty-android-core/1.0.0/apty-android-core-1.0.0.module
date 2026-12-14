@@ -1,0 +1,83 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.apty",
+    "module": "apty-android-core",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "apty-android-core-1.0.0.aar",
+          "url": "apty-android-core-1.0.0.aar",
+          "size": 143025,
+          "sha512": "14c6da2d1f0ab414dea1be71ee56158b71383ddddc736aedc6516528734bff2904501e4371469865335e3badd283310bda8a1a59eb395880b05537058f10e10c",
+          "sha256": "442233d503afc6f1f96f5a942d0b88d2c8e0faf8a05f2457b641deae6aed7832",
+          "sha1": "9d9ea13952f5ce1e0e47ebbb5970266e46a5fe0d",
+          "md5": "6331fbdd5fd9051d5404521c0cefd70e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "apty-android-core-1.0.0.aar",
+          "url": "apty-android-core-1.0.0.aar",
+          "size": 143025,
+          "sha512": "14c6da2d1f0ab414dea1be71ee56158b71383ddddc736aedc6516528734bff2904501e4371469865335e3badd283310bda8a1a59eb395880b05537058f10e10c",
+          "sha256": "442233d503afc6f1f96f5a942d0b88d2c8e0faf8a05f2457b641deae6aed7832",
+          "sha1": "9d9ea13952f5ce1e0e47ebbb5970266e46a5fe0d",
+          "md5": "6331fbdd5fd9051d5404521c0cefd70e"
+        }
+      ]
+    }
+  ]
+}

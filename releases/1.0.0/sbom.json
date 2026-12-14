@@ -1,0 +1,684 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:0f26617d-45cd-4058-99ad-534c1b1af5b6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-14T12:20:36.889Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "sbom.mjs",
+          "supplier": {
+            "name": "Apty"
+          }
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "bom-ref": "ai.apty:apty-android",
+      "name": "apty-android",
+      "group": "ai.apty",
+      "version": "1.0.0",
+      "supplier": {
+        "name": "Apty"
+      }
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "ai.apty:apty-android",
+      "group": "ai.apty",
+      "name": "apty-android",
+      "version": "1.0.0",
+      "purl": "pkg:maven/ai.apty/apty-android@1.0.0?type=aar",
+      "supplier": {
+        "name": "Apty"
+      },
+      "description": "Apty native Android SDK (AAR)",
+      "licenses": [
+        {
+          "license": {
+            "name": "Copyright Apty Inc. All rights reserved. Use is governed by your Apty agreement."
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "76384452bd26c58e79b218df3ce4f485fa7aa76d04633c177538d2c27d4536e5"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:apty-android/jni/arm64-v8a/libaptyyoga.so",
+          "name": "jni/arm64-v8a/libaptyyoga.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "271f6227e02837241c4a8aaa2afabe3d62709a2e260a13b3ad8c63fa5d4b52ca"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:apty-android/jni/armeabi-v7a/libaptyyoga.so",
+          "name": "jni/armeabi-v7a/libaptyyoga.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "bf3e2e8c568a9fbe80421493f07f301af6c31ad4ff5243a0d3b4e72043885bf5"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:apty-android/jni/x86/libaptyyoga.so",
+          "name": "jni/x86/libaptyyoga.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d74bd07171b7c3a5b63d6b6f5b3bc90e6fccd310ce0bda17fa99ac21ee29487f"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:apty-android/jni/x86_64/libaptyyoga.so",
+          "name": "jni/x86_64/libaptyyoga.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "10774538f6225af99acd99a7a09044048ac4d0bdb49295689568822d38ab90db"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ai.apty:apty-android-core",
+      "group": "ai.apty",
+      "name": "apty-android-core",
+      "version": "1.0.0",
+      "purl": "pkg:maven/ai.apty/apty-android-core@1.0.0?type=aar",
+      "supplier": {
+        "name": "Apty"
+      },
+      "description": "Apty screen capture library (AAR), a dependency of the SDK",
+      "licenses": [
+        {
+          "license": {
+            "name": "Copyright Apty Inc. All rights reserved. Use is governed by your Apty agreement."
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "442233d503afc6f1f96f5a942d0b88d2c8e0faf8a05f2457b641deae6aed7832"
+        }
+      ],
+      "components": []
+    },
+    {
+      "type": "file",
+      "bom-ref": "runtime-native.js",
+      "name": "runtime-native.js",
+      "version": "1.0.0",
+      "supplier": {
+        "name": "Apty"
+      },
+      "purl": "pkg:generic/apty/runtime-native.js@1.0.0",
+      "description": "Embedded TypeScript runtime, assets/runtime-native.js in the sdk AAR",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f95052a09743c7e145dcacb30f96ca9c6996b1816b56f3e6c697b16d1221dd5a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "Yoga",
+      "name": "Yoga",
+      "version": "3.2.1",
+      "purl": "pkg:github/facebook/yoga@v3.2.1",
+      "supplier": {
+        "name": "Meta Platforms, Inc."
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "Flexbox layout engine, vendored and renamed (ai.apty.yoga, AptyYG*), statically inside libaptyyoga.so",
+      "properties": [
+        {
+          "name": "apty:linkage",
+          "value": "static"
+        },
+        {
+          "name": "apty:includedIn",
+          "value": "ai.apty:apty-android"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "QuickJS",
+      "name": "QuickJS",
+      "version": "2024-02-14",
+      "purl": "pkg:generic/quickjs@2024-02-14",
+      "supplier": {
+        "name": "Fabrice Bellard and Charlie Gordon"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "JavaScript engine, statically inside libquickjs-android-wrapper.so (QuickJS BigNum 2024-02-14 as built into wang.harlon.quickjs:wrapper-android:3.2.3 (https://github.com/HarlonWang/quickjs-wrapper/tree/3.2.3) and shipped unchanged in its Apty repack ai.apty:quickjs-wrapper-android:3.2.3, MIT per https://bellard.org/quickjs/)",
+      "properties": [
+        {
+          "name": "apty:linkage",
+          "value": "static"
+        },
+        {
+          "name": "apty:includedIn",
+          "value": "ai.apty:quickjs-wrapper-android:3.2.3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ai.apty:quickjs-wrapper-android:3.2.3",
+      "group": "ai.apty",
+      "name": "quickjs-wrapper-android",
+      "version": "3.2.3",
+      "purl": "pkg:maven/ai.apty/quickjs-wrapper-android@3.2.3?type=aar",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e2fe58732618dc11117985919a78cb79368dc4fe7a63118fcea255db0495f59c"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:quickjs-wrapper-android:3.2.3/jni/arm64-v8a/libquickjs-android-wrapper.so",
+          "name": "jni/arm64-v8a/libquickjs-android-wrapper.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6d7b491080e5c0b6e5f49ff0aced21f120b08c1d1994392ed2f9ef46c0ef6aa7"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:quickjs-wrapper-android:3.2.3/jni/armeabi-v7a/libquickjs-android-wrapper.so",
+          "name": "jni/armeabi-v7a/libquickjs-android-wrapper.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "01947841e8d888f8713e22b4e12a31e11220e98e8c6fa915cdef390950ea1d76"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:quickjs-wrapper-android:3.2.3/jni/x86/libquickjs-android-wrapper.so",
+          "name": "jni/x86/libquickjs-android-wrapper.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "854eafd5d4de30b9cf950e5cedb2b3422b2cfea373869884301820e0c910f59e"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "ai.apty:quickjs-wrapper-android:3.2.3/jni/x86_64/libquickjs-android-wrapper.so",
+          "name": "jni/x86_64/libquickjs-android-wrapper.so",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3728422a3a48450372e0e528da3c75da74e7e86825eeb766b2d814e54e5015d1"
+            }
+          ]
+        }
+      ],
+      "pedigree": {
+        "ancestors": [
+          {
+            "type": "library",
+            "bom-ref": "wang.harlon.quickjs:wrapper-android:3.2.3",
+            "group": "wang.harlon.quickjs",
+            "name": "wrapper-android",
+            "version": "3.2.3",
+            "purl": "pkg:maven/wang.harlon.quickjs/wrapper-android@3.2.3?type=aar",
+            "hashes": [
+              {
+                "alg": "SHA-256",
+                "content": "b1d0c550818f07e411b6e6f0eb21b28d83ed2e227d6129395be9e5a2167f4f0c"
+              }
+            ]
+          }
+        ],
+        "notes": "Repacked by Apty: assets/** (5 upstream test scripts) removed, proguard.txt replaced by a keep scoped to com.whl.quickjs.**, META-INF/APTY-REPACK.txt added; every other entry, the native libraries included, copied byte for byte."
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "com.squareup.okhttp3:okhttp:4.12.0",
+      "group": "com.squareup.okhttp3",
+      "name": "okhttp",
+      "version": "4.12.0",
+      "purl": "pkg:maven/com.squareup.okhttp3/okhttp@4.12.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "com.squareup.okio:okio-jvm:3.6.0",
+      "group": "com.squareup.okio",
+      "name": "okio-jvm",
+      "version": "3.6.0",
+      "purl": "pkg:maven/com.squareup.okio/okio-jvm@3.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "com.squareup.okio:okio:3.6.0",
+      "group": "com.squareup.okio",
+      "name": "okio",
+      "version": "3.6.0",
+      "purl": "pkg:maven/com.squareup.okio/okio@3.6.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "apty:metadataOnly",
+          "value": "module file redirects its runtime to com.squareup.okio:okio-jvm:3.6.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlin:kotlin-stdlib-common:2.2.0",
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib-common",
+      "version": "2.2.0",
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@2.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "apty:metadataOnly",
+          "value": "module file: no variant ships a file (dependencies only)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10",
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib-jdk7",
+      "version": "1.9.10",
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk7@1.9.10",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac6361bf9ad1ed382c2103d9712c47cdec166232b4903ed596e8876b0681c9b7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10",
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib-jdk8",
+      "version": "1.9.10",
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk8@1.9.10",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a4c74d94d64ce1abe53760fe0389dd941f6fc558d0dab35e47c085a11ec80f28"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlin:kotlin-stdlib:2.2.0",
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib",
+      "version": "2.2.0",
+      "purl": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@2.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "65d12d85a3b865c160db9147851712a64b10dadd68b22eea22a95bf8a8670dca"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlinx:kotlinx-serialization-bom:1.9.0",
+      "group": "org.jetbrains.kotlinx",
+      "name": "kotlinx-serialization-bom",
+      "version": "1.9.0",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-bom@1.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "apty:metadataOnly",
+          "value": "POM packaging is pom (no module file)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.0",
+      "group": "org.jetbrains.kotlinx",
+      "name": "kotlinx-serialization-core-jvm",
+      "version": "1.9.0",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-core-jvm@1.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1f0afa172110e45a7231ef1b44ae8fd84c1ebaff96f3fc3ad68ef8c48120b59c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.0",
+      "group": "org.jetbrains.kotlinx",
+      "name": "kotlinx-serialization-core",
+      "version": "1.9.0",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-core@1.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "apty:metadataOnly",
+          "value": "module file redirects its runtime to org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.9.0",
+      "group": "org.jetbrains.kotlinx",
+      "name": "kotlinx-serialization-json-jvm",
+      "version": "1.9.0",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-json-jvm@1.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d94cc34cae39246a1af74fda63f9c4812ce12216ef641d5fa3bbbb539a6922d8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0",
+      "group": "org.jetbrains.kotlinx",
+      "name": "kotlinx-serialization-json",
+      "version": "1.9.0",
+      "purl": "pkg:maven/org.jetbrains.kotlinx/kotlinx-serialization-json@1.9.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "apty:metadataOnly",
+          "value": "module file redirects its runtime to org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.9.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains:annotations:13.0",
+      "group": "org.jetbrains",
+      "name": "annotations",
+      "version": "13.0",
+      "purl": "pkg:maven/org.jetbrains/annotations@13.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "wang.harlon.quickjs:wrapper-java:3.2.3",
+      "group": "wang.harlon.quickjs",
+      "name": "wrapper-java",
+      "version": "3.2.3",
+      "purl": "pkg:maven/wang.harlon.quickjs/wrapper-java@3.2.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f795c28787ecf77b7081fdc9764ce75dc7f9d39402c56b09161625d3ce97de3"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "ai.apty:apty-android",
+      "dependsOn": [
+        "ai.apty:apty-android-core",
+        "runtime-native.js",
+        "Yoga",
+        "QuickJS",
+        "ai.apty:quickjs-wrapper-android:3.2.3",
+        "com.squareup.okhttp3:okhttp:4.12.0",
+        "com.squareup.okio:okio-jvm:3.6.0",
+        "com.squareup.okio:okio:3.6.0",
+        "org.jetbrains.kotlin:kotlin-stdlib-common:2.2.0",
+        "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10",
+        "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10",
+        "org.jetbrains.kotlin:kotlin-stdlib:2.2.0",
+        "org.jetbrains.kotlinx:kotlinx-serialization-bom:1.9.0",
+        "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.0",
+        "org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.0",
+        "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.9.0",
+        "org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0",
+        "org.jetbrains:annotations:13.0",
+        "wang.harlon.quickjs:wrapper-java:3.2.3"
+      ]
+    },
+    {
+      "ref": "ai.apty:apty-android-core",
+      "dependsOn": []
+    },
+    {
+      "ref": "runtime-native.js",
+      "dependsOn": []
+    },
+    {
+      "ref": "Yoga",
+      "dependsOn": []
+    },
+    {
+      "ref": "QuickJS",
+      "dependsOn": []
+    },
+    {
+      "ref": "ai.apty:quickjs-wrapper-android:3.2.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "com.squareup.okhttp3:okhttp:4.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "com.squareup.okio:okio-jvm:3.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "com.squareup.okio:okio:3.6.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlin:kotlin-stdlib-common:2.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlin:kotlin-stdlib:2.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlinx:kotlinx-serialization-bom:1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "org.jetbrains:annotations:13.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "wang.harlon.quickjs:wrapper-java:3.2.3",
+      "dependsOn": []
+    }
+  ]
+}

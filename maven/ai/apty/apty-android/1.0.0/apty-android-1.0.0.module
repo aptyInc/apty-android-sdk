@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.apty",
+    "module": "apty-android",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ai.apty",
+          "module": "apty-android-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "apty-android-1.0.0.aar",
+          "url": "apty-android-1.0.0.aar",
+          "size": 2172274,
+          "sha512": "ac48aa8117fdc1f1fa25198941e8992cd89ce4846ce111e0ed7adc78e5b75c3c6206260472f971f8b64816026f0e4ead6b57af7f052cab3340e8a9931afc9f84",
+          "sha256": "76384452bd26c58e79b218df3ce4f485fa7aa76d04633c177538d2c27d4536e5",
+          "sha1": "bb29333b10b8769630b2d785f8f25ad17ddc95f3",
+          "md5": "ec7635e659c38704c48b1e169f131c5d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "ai.apty",
+          "module": "quickjs-wrapper-android",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "ai.apty",
+          "module": "apty-android-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "apty-android-1.0.0.aar",
+          "url": "apty-android-1.0.0.aar",
+          "size": 2172274,
+          "sha512": "ac48aa8117fdc1f1fa25198941e8992cd89ce4846ce111e0ed7adc78e5b75c3c6206260472f971f8b64816026f0e4ead6b57af7f052cab3340e8a9931afc9f84",
+          "sha256": "76384452bd26c58e79b218df3ce4f485fa7aa76d04633c177538d2c27d4536e5",
+          "sha1": "bb29333b10b8769630b2d785f8f25ad17ddc95f3",
+          "md5": "ec7635e659c38704c48b1e169f131c5d"
+        }
+      ]
+    }
+  ]
+}
