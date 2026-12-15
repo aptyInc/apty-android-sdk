@@ -35,11 +35,11 @@
         {
           "name": "apty-android-core-1.0.0.aar",
           "url": "apty-android-core-1.0.0.aar",
-          "size": 143025,
-          "sha512": "14c6da2d1f0ab414dea1be71ee56158b71383ddddc736aedc6516528734bff2904501e4371469865335e3badd283310bda8a1a59eb395880b05537058f10e10c",
-          "sha256": "442233d503afc6f1f96f5a942d0b88d2c8e0faf8a05f2457b641deae6aed7832",
-          "sha1": "9d9ea13952f5ce1e0e47ebbb5970266e46a5fe0d",
-          "md5": "6331fbdd5fd9051d5404521c0cefd70e"
+          "size": 146451,
+          "sha512": "386c6a39645d56f7782b919f78341582c36e44e9c1b606383c0e0d5556cffa702d60dc7046cdaac82426d81a89ac56165a89c96ab712358da6b1ceff5d76f861",
+          "sha256": "47e2b53857e3ccef51b5930f735e8ef6531b7081a8ba22aec33aca0bc5b4c732",
+          "sha1": "866d3421763ff90f5f8bf31b4be74e2cb99d9c01",
+          "md5": "7319a0b3d61e245d49feaa6116b88c2d"
         }
       ]
     },
@@ -71,11 +71,11 @@
         {
           "name": "apty-android-core-1.0.0.aar",
           "url": "apty-android-core-1.0.0.aar",
-          "size": 143025,
-          "sha512": "14c6da2d1f0ab414dea1be71ee56158b71383ddddc736aedc6516528734bff2904501e4371469865335e3badd283310bda8a1a59eb395880b05537058f10e10c",
-          "sha256": "442233d503afc6f1f96f5a942d0b88d2c8e0faf8a05f2457b641deae6aed7832",
-          "sha1": "9d9ea13952f5ce1e0e47ebbb5970266e46a5fe0d",
-          "md5": "6331fbdd5fd9051d5404521c0cefd70e"
+          "size": 146451,
+          "sha512": "386c6a39645d56f7782b919f78341582c36e44e9c1b606383c0e0d5556cffa702d60dc7046cdaac82426d81a89ac56165a89c96ab712358da6b1ceff5d76f861",
+          "sha256": "47e2b53857e3ccef51b5930f735e8ef6531b7081a8ba22aec33aca0bc5b4c732",
+          "sha1": "866d3421763ff90f5f8bf31b4be74e2cb99d9c01",
+          "md5": "7319a0b3d61e245d49feaa6116b88c2d"
         }
       ]
     }

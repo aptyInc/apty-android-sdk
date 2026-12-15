@@ -2,9 +2,9 @@
 
 **Verdict: PASS**
 
-- Commit: `8bd7d17b56ac2df02876c3fdd2adfbd26a236268`
+- Commit: `5c9c5db16de4a8d28af3da3d12d7223d54a6c792`
 - Apty version: 1.0.0
-- Generated: 2026-12-14T12:20:37.725Z
+- Generated: 2026-12-15T09:09:58.465Z
 - Tools: ndk 27.1.12297006; build-tools 37.0.0; javac javac 17.0.21.1; node v24.21.0
 - Phase 8 (EXPIRES phase-8 entries enforced): yes
 
@@ -12,8 +12,8 @@
 
 | Artifact | SHA-256 | Size (bytes) |
 | --- | --- | --- |
-| sdk | 76384452bd26c58e79b218df3ce4f485fa7aa76d04633c177538d2c27d4536e5 | 2172274 |
-| core | 442233d503afc6f1f96f5a942d0b88d2c8e0faf8a05f2457b641deae6aed7832 | 143025 |
+| sdk | 51787b70105ada6a905ea7cc93e57ff089d9f9598c6c32dec5a5e3f2137f57ef | 2181811 |
+| core | 47e2b53857e3ccef51b5930f735e8ef6531b7081a8ba22aec33aca0bc5b4c732 | 146451 |
 
 ## Summary
 
@@ -34,7 +34,7 @@
 
 Result: **PASS**
 
-- 158 source files scanned under sdk-android/sdk/src/main/java, core-android/src/main/java, sdk-android/yoga/java.
+- 159 source files scanned under sdk-android/sdk/src/main/java, core-android/src/main/java, sdk-android/yoga/java.
 - Network entries: the gate proves the named rule's guard is called in the named file, not that it guards that exact call; each site is reviewed in network-sites.txt.
 
 ### Allowed, with reasons
@@ -152,6 +152,7 @@ Result: **PASS**
 | core | ai.apty.core.CapturedNode | public static final void write$Self$core(ai.apty.core.CapturedNode, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.ComposeIdScanner | public final long now$core(); |
 | core | ai.apty.core.ElementCapability | public static final void write$Self$core(ai.apty.core.ElementCapability, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
+| core | ai.apty.core.FieldValueReader | public final java.lang.String read$core(android.view.View); |
 | core | ai.apty.core.HierarchySerializer | public final boolean isGenerated$core(int); |
 | core | ai.apty.core.NodeState | public static final void write$Self$core(ai.apty.core.NodeState, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.Rect | public static final void write$Self$core(ai.apty.core.Rect, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
@@ -404,7 +405,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- Bundled runtime: assets/runtime-native.js, 953009 bytes, SHA-256 f95052a09743c7e145dcacb30f96ca9c6996b1816b56f3e6c697b16d1221dd5a.
+- Bundled runtime: assets/runtime-native.js, 972353 bytes, SHA-256 2f3604dd84f6bd0a515b0f89351dc569f3fa6cc4b2f5cbcad8f458e4cca574b7.
 - It equals sdk/src/main/assets/runtime-native.js in this tree.
 - Debug-only behaviour (DebugMirror, local http) follows the host app's FLAG_DEBUGGABLE (AptyDependencies.live); the tests below prove it, and the gate checks they still exist.
 
@@ -433,7 +434,7 @@ Result: **PASS**
 
 | Artifact | Path | Size (bytes) | SHA-256 |
 | --- | --- | --- | --- |
-| sdk | assets/runtime-native.js | 953009 | f95052a09743c7e145dcacb30f96ca9c6996b1816b56f3e6c697b16d1221dd5a |
+| sdk | assets/runtime-native.js | 972353 | 2f3604dd84f6bd0a515b0f89351dc569f3fa6cc4b2f5cbcad8f458e4cca574b7 |
 
 ### Resources
 
@@ -468,7 +469,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- R8 dry run (keep only Apty's public API, plus every consumer rule): 994 classes survive, 950228 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
+- R8 dry run (keep only Apty's public API, plus every consumer rule): 996 classes survive, 953180 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
 
 ### Allowed, with reasons
 
@@ -499,8 +500,8 @@ Result: **PASS**
 
 | Message |
 | --- |
-| Info in /tmp/tmp.ml6U7DTM9d/r8/rules/05.pro at line 10, column 1: |
-| Info in /tmp/tmp.ml6U7DTM9d/r8/rules/05.pro at line 11, column 1: |
+| Info in /tmp/tmp.A4wI8jGuf9/r8/rules/05.pro at line 10, column 1: |
+| Info in /tmp/tmp.A4wI8jGuf9/r8/rules/05.pro at line 11, column 1: |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
@@ -564,19 +565,19 @@ Result: **PASS**
 Result: **PASS**
 
 - dexMinified includes the R stand-in classes generated from R.txt (a host app has them too); installDeltaPerAbi counts AAR assets, not jar resources such as OkHttp's publicsuffixes.gz (a few tens of KB).
-- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 953009 B.
+- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 972353 B.
 
 ### Sizes against budget
 
 | Measure | Bytes | Budget (bytes) | Delta |
 | --- | --- | --- | --- |
-| aarSdk | 2172274 | 2378752 | -206478 |
-| aarCore | 143025 | 152576 | -9551 |
+| aarSdk | 2181811 | 2378752 | -196941 |
+| aarCore | 146451 | 152576 | -6125 |
 | nativePerAbi | 1751400 | 1927168 | -175768 |
-| runtimeJs | 953009 | 1028096 | -75087 |
-| dexOurs | 1389940 | 1519616 | -129676 |
-| dexMinified | 950228 | 1037312 | -87084 |
-| installDeltaPerAbi | 3654637 | 3992576 | -337939 |
+| runtimeJs | 972353 | 1028096 | -55743 |
+| dexOurs | 1395508 | 1519616 | -124108 |
+| dexMinified | 953180 | 1037312 | -84132 |
+| installDeltaPerAbi | 3676933 | 3992576 | -315643 |
 
 ## How to reproduce
 
