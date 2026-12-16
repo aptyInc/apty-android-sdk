@@ -24,13 +24,6 @@
       },
       "dependencies": [
         {
-          "group": "ai.apty",
-          "module": "apty-android-core",
-          "version": {
-            "requires": "1.0.0"
-          }
-        },
-        {
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
@@ -42,11 +35,11 @@
         {
           "name": "apty-android-1.0.0.aar",
           "url": "apty-android-1.0.0.aar",
-          "size": 2181891,
-          "sha512": "ad0b55e40c02841ebb225c3a1b6d217da82ba10a76986ec6592ad5c2586d739f971ea501ab57cc1525fafb66f596e003a03af0335e13c71235074b84e5a6a003",
-          "sha256": "3beaa42ed551fb3067becedab079af0a75eba7ae456a0f9e13e7400e7f426e28",
-          "sha1": "b3468ce626d2182c36becd3e0f78e5e569b4a206",
-          "md5": "8cf1f575f04d5f521b801a8b2788175a"
+          "size": 2117403,
+          "sha512": "2044494f73af7d38cc0113363abcda1b429f66f9b70cc46d0b40abea37adb162c42eba1f787464ef5418ffb3aefa23c0e342ce314cc90aa007e0a4e3b3d09aea",
+          "sha256": "20dfd55971021528f888c9467472bfd2d7ca70732c5ef8b364ab22cd67aad4f1",
+          "sha1": "b68e9adfb729fd9150a0339bbaddf0ec803dbff8",
+          "md5": "c1049be8a992e1c003acf3644a435501"
         }
       ]
     },
@@ -59,6 +52,13 @@
         "org.gradle.usage": "java-runtime"
       },
       "dependencies": [
+        {
+          "group": "ai.apty",
+          "module": "apty-android-core",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
         {
           "group": "org.jetbrains.kotlinx",
           "module": "kotlinx-serialization-json",
@@ -81,13 +81,6 @@
           }
         },
         {
-          "group": "ai.apty",
-          "module": "apty-android-core",
-          "version": {
-            "requires": "1.0.0"
-          }
-        },
-        {
           "group": "org.jetbrains.kotlin",
           "module": "kotlin-stdlib",
           "version": {
@@ -99,11 +92,11 @@
         {
           "name": "apty-android-1.0.0.aar",
           "url": "apty-android-1.0.0.aar",
-          "size": 2181891,
-          "sha512": "ad0b55e40c02841ebb225c3a1b6d217da82ba10a76986ec6592ad5c2586d739f971ea501ab57cc1525fafb66f596e003a03af0335e13c71235074b84e5a6a003",
-          "sha256": "3beaa42ed551fb3067becedab079af0a75eba7ae456a0f9e13e7400e7f426e28",
-          "sha1": "b3468ce626d2182c36becd3e0f78e5e569b4a206",
-          "md5": "8cf1f575f04d5f521b801a8b2788175a"
+          "size": 2117403,
+          "sha512": "2044494f73af7d38cc0113363abcda1b429f66f9b70cc46d0b40abea37adb162c42eba1f787464ef5418ffb3aefa23c0e342ce314cc90aa007e0a4e3b3d09aea",
+          "sha256": "20dfd55971021528f888c9467472bfd2d7ca70732c5ef8b364ab22cd67aad4f1",
+          "sha1": "b68e9adfb729fd9150a0339bbaddf0ec803dbff8",
+          "md5": "c1049be8a992e1c003acf3644a435501"
         }
       ]
     }

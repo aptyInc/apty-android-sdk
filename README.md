@@ -78,7 +78,7 @@ Every release keeps its evidence under `releases/<version>/`:
 
 - `BUILD_ID`: the build's identity (source tree, bundled runtime, version file and repack hashes);
 - `sbom.json`: CycloneDX 1.5 SBOM of the SDK and every release dependency, with SHA-256 hashes;
-- `bank-gate-report.md` and `report.json`: the bank readiness gate run on these exact AARs.
+- `release-checks-report.md` and `report.json`: the release artifact checks run on these exact AARs.
 
 Each file under `maven/` has `.md5`, `.sha1`, `.sha256` and `.sha512` checksums, and each release is an annotated
 git tag (`1.0.0`). Gradle's dependency verification (`gradle/verification-metadata.xml`) can pin the SHA-256s; while

@@ -1,19 +1,19 @@
-# Apty Android SDK: bank readiness gate
+# Apty Android SDK: release artifact checks
 
 **Verdict: PASS**
 
-- Commit: `5bccd07cad45580199cbe1c1da25d34408080401`
+- Commit: `25a4f8da89813f0e161db1593cdbd47167574f9c`
 - Apty version: 1.0.0
-- Generated: 2026-12-15T12:37:27.914Z
+- Generated: 2026-12-16T08:46:03.720Z
 - Tools: ndk 27.1.12297006; build-tools 37.0.0; javac javac 17.0.21.1; node v24.21.0
-- Phase 8 (EXPIRES phase-8 entries enforced): yes
+- Release-strict (EXPIRES release entries enforced): yes
 
 ## Artifacts
 
 | Artifact | SHA-256 | Size (bytes) |
 | --- | --- | --- |
-| sdk | 3beaa42ed551fb3067becedab079af0a75eba7ae456a0f9e13e7400e7f426e28 | 2181891 |
-| core | 47e2b53857e3ccef51b5930f735e8ef6531b7081a8ba22aec33aca0bc5b4c732 | 146451 |
+| sdk | 20dfd55971021528f888c9467472bfd2d7ca70732c5ef8b364ab22cd67aad4f1 | 2117403 |
+| core | fca611377249da65f27f5d0dbafcdb87e878e3745712c8da613df20e34b4ba16 | 243329 |
 
 ## Summary
 
@@ -34,7 +34,7 @@
 
 Result: **PASS**
 
-- 159 source files scanned under sdk-android/sdk/src/main/java, core-android/src/main/java, sdk-android/yoga/java.
+- 163 source files scanned under sdk-android/sdk/src/main/java, core-android/src/main/java, sdk-android/yoga/java.
 - Network entries: the gate proves the named rule's guard is called in the named file, not that it guards that exact call; each site is reviewed in network-sites.txt.
 
 ### Allowed, with reasons
@@ -42,13 +42,13 @@ Result: **PASS**
 | List | Subject | Literal | Reason |
 | --- | --- | --- | --- |
 | source.txt | sdk-android/yoga/java/ai/apty/yoga/YogaNative.java | System.loadLibrary("aptyyoga") | loads our own vendored, renamed Yoga (libaptyyoga.so, built from yoga/ in this repo); spec §6 ruling allows our bundled native libraries |
-| source.txt | sdk-android/sdk/src/main/java/ai/apty/android/runtime/AppWindows.kt | TOOLBAR_TYPE = 1005 | the @hide window type value is only compared with the public WindowManager.LayoutParams.type field; nothing hidden is called or read |
-| source.txt | sdk-android/sdk/src/main/java/ai/apty/android/runtime/AppWindows.kt | text toolbar (type 1005) | a KDoc comment naming the same compared value; no code |
-| source.txt | sdk-android/sdk/src/main/java/ai/apty/android/runtime/AppWindows.kt | "android.widget.PopupWindow\$PopupDecorView" | compared with view.javaClass.name only; no class is loaded or called by name |
-| source.txt | sdk-android/sdk/src/main/java/ai/apty/android/runtime/AppWindows.kt | "android.widget.PopupWindow\$PopupBackgroundView" | compared with view.javaClass.name only; no class is loaded or called by name |
-| source.txt | sdk-android/sdk/src/main/java/ai/apty/android/runtime/AppWindows.kt | "android.widget.Editor\$" | a name prefix compared with view.javaClass.name only; no class is loaded or called by name |
-| source.txt | sdk-android/sdk/src/main/java/ai/apty/android/runtime/AppWindows.kt | "androidx.compose.ui.platform.AbstractComposeView" | compared with names from a Class.getSuperclass walk (java.lang.Class metadata, not java.lang.reflect); nothing is invoked |
-| source.txt | sdk-android/sdk/src/main/java/ai/apty/android/runtime/ScreenPicture.kt | "androidx.compose.ui.platform.AndroidComposeView" | compared with view.javaClass.name only; no class is loaded or called by name |
+| source.txt | core-android/src/main/java/ai/apty/core/AppWindows.kt | TOOLBAR_TYPE = 1005 | the @hide window type value is only compared with the public WindowManager.LayoutParams.type field; nothing hidden is called or read |
+| source.txt | core-android/src/main/java/ai/apty/core/AppWindows.kt | text toolbar (type 1005) | a KDoc comment naming the same compared value; no code |
+| source.txt | core-android/src/main/java/ai/apty/core/AppWindows.kt | "android.widget.PopupWindow\$PopupDecorView" | compared with view.javaClass.name only; no class is loaded or called by name |
+| source.txt | core-android/src/main/java/ai/apty/core/AppWindows.kt | "android.widget.PopupWindow\$PopupBackgroundView" | compared with view.javaClass.name only; no class is loaded or called by name |
+| source.txt | core-android/src/main/java/ai/apty/core/AppWindows.kt | "android.widget.Editor\$" | a name prefix compared with view.javaClass.name only; no class is loaded or called by name |
+| source.txt | core-android/src/main/java/ai/apty/core/AppWindows.kt | "androidx.compose.ui.platform.AbstractComposeView" | compared with names from a Class.getSuperclass walk (java.lang.Class metadata, not java.lang.reflect); nothing is invoked |
+| source.txt | core-android/src/main/java/ai/apty/core/ScreenPicture.kt | "androidx.compose.ui.platform.AndroidComposeView" | compared with view.javaClass.name only; no class is loaded or called by name |
 | source.txt | sdk-android/sdk/src/main/java/ai/apty/android/render/RenderViews.kt | "androidx.view.accessibility.AccessibilityNodeInfoCompat.TOOLTIP_TEXT_KEY" | an AccessibilityNodeInfo extras key string, as AndroidX sets it; data, not a class lookup |
 | source.txt | sdk-android/sdk/src/main/java/ai/apty/android/render/RenderViews.kt | "android.widget.Button" | AccessibilityNodeInfo.className role name, as React Native Android sets it; a string handed to accessibility services, never loaded |
 | source.txt | sdk-android/sdk/src/main/java/ai/apty/android/render/RenderViews.kt | "android.widget.ImageButton" | AccessibilityNodeInfo.className role name; never loaded |
@@ -108,7 +108,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- java.lang.Class metadata reads (allowed, counted): getName 9, getSimpleName 58, getSuperclass 3; System.loadLibrary("aptyyoga") from YogaNative: 1.
+- java.lang.Class metadata reads (allowed, counted): getName 8, getSimpleName 66, getSuperclass 3; System.loadLibrary("aptyyoga") from YogaNative: 1.
 
 ### Kotlin `internal`, reachable from Java (public in bytecode, `$`-mangled)
 
@@ -122,9 +122,16 @@ Result: **PASS**
 | sdk | ai.apty.android.Apty | public final void setProcessName$sdk(kotlin.jvm.functions.Function1<? super android.content.Context, java.lang.String>); |
 | sdk | ai.apty.android.Apty | public final kotlin.jvm.functions.Function1<java.lang.String, kotlin.Unit> getLog$sdk(); |
 | sdk | ai.apty.android.Apty | public final void setLog$sdk(kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit>); |
+| sdk | ai.apty.android.Apty | public final ai.apty.android.ScreenDeclarations getScreens$sdk(); |
+| sdk | ai.apty.android.Apty | public final ai.apty.android.GuideList getGuideList$sdk(); |
+| sdk | ai.apty.android.Apty | public final void screenReleased$sdk(ai.apty.android.AptyScreen); |
 | sdk | ai.apty.android.Apty | public final void resetForTesting$sdk(); |
 | sdk | ai.apty.android.Apty | public final android.app.Activity activityOf$sdk(android.content.Context); |
+| sdk | ai.apty.android.AptyController$Companion | public final java.util.List<java.lang.String> getHOST_CAPABILITIES$sdk(); |
 | sdk | ai.apty.android.AptyController | public final java.lang.String sessionConfig$sdk(ai.apty.android.loader.AppConfig, java.lang.String, ai.apty.android.loader.AppConfig$Environment, ai.apty.android.AptyController$Target); |
+| sdk | ai.apty.android.AptyScreen | public final java.lang.String getToken$sdk(); |
+| sdk | ai.apty.android.GuideList | public final void clearForTesting$sdk(); |
+| sdk | ai.apty.android.ScreenDeclarations | public final void clearForTesting$sdk(); |
 | sdk | ai.apty.android.loader.RuntimeStore$Attempt | public static final void write$Self$sdk(ai.apty.android.loader.RuntimeStore$Attempt, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | sdk | ai.apty.android.media.ImageViewer | public final void decoded$sdk(android.graphics.drawable.Drawable); |
 | sdk | ai.apty.android.media.PdfViewer | public final java.io.File getFile$sdk(); |
@@ -148,15 +155,16 @@ Result: **PASS**
 | sdk | ai.apty.android.runtime.MeasuredSize | public static final void write$Self$sdk(ai.apty.android.runtime.MeasuredSize, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | sdk | ai.apty.android.runtime.PointEvent | public static final void write$Self$sdk(ai.apty.android.runtime.PointEvent, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | sdk | ai.apty.android.runtime.PostReply | public static final void write$Self$sdk(ai.apty.android.runtime.PostReply, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
-| sdk | ai.apty.android.runtime.SecureStore$Sealed | public static final void write$Self$sdk(ai.apty.android.runtime.SecureStore$Sealed, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.CapturedNode | public static final void write$Self$core(ai.apty.core.CapturedNode, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.ComposeIdScanner | public final long now$core(); |
+| core | ai.apty.core.DeviceMemory | public final void reloadForTest$core(); |
 | core | ai.apty.core.ElementCapability | public static final void write$Self$core(ai.apty.core.ElementCapability, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.FieldValueReader | public final java.lang.String read$core(android.view.View); |
 | core | ai.apty.core.HierarchySerializer | public final boolean isGenerated$core(int); |
 | core | ai.apty.core.NodeState | public static final void write$Self$core(ai.apty.core.NodeState, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.Rect | public static final void write$Self$core(ai.apty.core.Rect, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.ScrollState | public static final void write$Self$core(ai.apty.core.ScrollState, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
+| core | ai.apty.core.SecureStore$Sealed | public static final void write$Self$core(ai.apty.core.SecureStore$Sealed, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.ValueChangeObserver$Companion | public final java.lang.String valueToken$core(android.view.View); |
 | core | ai.apty.core.ValueChangeObserver$Companion | public final java.lang.String valueToken$core(android.view.View, java.lang.Integer); |
 | core | ai.apty.core.VirtualNodes | public final ai.apty.core.VirtualNodes$Descent children$core(android.view.View, java.lang.String, int[], java.lang.Long); |
@@ -405,7 +413,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- Bundled runtime: assets/runtime-native.js, 972739 bytes, SHA-256 2300d1a4a62ab110cd1e27000d767f87df789cc8faf9a6845f7e3b05990d1507.
+- Bundled runtime: assets/runtime-native.js, 925406 bytes, SHA-256 951d7289711f7a213cfd16b35b70e646b1317edb4926192245862c191ecdc779.
 - It equals sdk/src/main/assets/runtime-native.js in this tree.
 - Debug-only behaviour (DebugMirror, local http) follows the host app's FLAG_DEBUGGABLE (AptyDependencies.live); the tests below prove it, and the gate checks they still exist.
 
@@ -434,7 +442,7 @@ Result: **PASS**
 
 | Artifact | Path | Size (bytes) | SHA-256 |
 | --- | --- | --- | --- |
-| sdk | assets/runtime-native.js | 972739 | 2300d1a4a62ab110cd1e27000d767f87df789cc8faf9a6845f7e3b05990d1507 |
+| sdk | assets/runtime-native.js | 925406 | 951d7289711f7a213cfd16b35b70e646b1317edb4926192245862c191ecdc779 |
 
 ### Resources
 
@@ -469,7 +477,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- R8 dry run (keep only Apty's public API, plus every consumer rule): 996 classes survive, 953180 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
+- R8 dry run (keep only Apty's public API, plus every consumer rule): 1018 classes survive, 967340 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
 
 ### Allowed, with reasons
 
@@ -500,8 +508,8 @@ Result: **PASS**
 
 | Message |
 | --- |
-| Info in /tmp/tmp.x3EVbud1nX/r8/rules/05.pro at line 10, column 1: |
-| Info in /tmp/tmp.x3EVbud1nX/r8/rules/05.pro at line 11, column 1: |
+| Info in /tmp/tmp.EIqmvEPcch/r8/rules/05.pro at line 10, column 1: |
+| Info in /tmp/tmp.EIqmvEPcch/r8/rules/05.pro at line 11, column 1: |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
@@ -565,24 +573,24 @@ Result: **PASS**
 Result: **PASS**
 
 - dexMinified includes the R stand-in classes generated from R.txt (a host app has them too); installDeltaPerAbi counts AAR assets, not jar resources such as OkHttp's publicsuffixes.gz (a few tens of KB).
-- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 972739 B.
+- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 925406 B.
 
 ### Sizes against budget
 
 | Measure | Bytes | Budget (bytes) | Delta |
 | --- | --- | --- | --- |
-| aarSdk | 2181891 | 2378752 | -196861 |
-| aarCore | 146451 | 152576 | -6125 |
+| aarSdk | 2117403 | 2269184 | -151781 |
+| aarCore | 243329 | 262144 | -18815 |
 | nativePerAbi | 1751400 | 1927168 | -175768 |
-| runtimeJs | 972739 | 1028096 | -55357 |
-| dexOurs | 1395508 | 1519616 | -124108 |
-| dexMinified | 953180 | 1037312 | -84132 |
-| installDeltaPerAbi | 3677319 | 3992576 | -315257 |
+| runtimeJs | 925406 | 1028096 | -102690 |
+| dexOurs | 1434428 | 1519616 | -85188 |
+| dexMinified | 967340 | 1037312 | -69972 |
+| installDeltaPerAbi | 3644146 | 3992576 | -348430 |
 
 ## How to reproduce
 
 From `packages/libs/native/sdk-android`, after the release build:
 
 ```
-scripts/bank-gate/check-bank-gate.sh --aar sdk/build/outputs/aar/sdk-release.aar --aar ../core-android/build/outputs/aar/core-release.aar --report /home/runner/work/_temp/bank-gate --phase8
+scripts/release-checks/check-release-artifacts.sh --aar sdk/build/outputs/aar/sdk-release.aar --aar ../core-android/build/outputs/aar/core-release.aar --report /home/runner/work/_temp/release-checks --release-strict
 ```
