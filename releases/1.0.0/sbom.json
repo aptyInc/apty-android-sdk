@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:94fa798d-a41e-4457-b355-e688bcdf2cd6",
+  "serialNumber": "urn:uuid:093ebba8-6c66-4bac-b67a-5d6bde13b311",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-16T08:46:00.547Z",
+    "timestamp": "2026-12-24T12:50:27.177Z",
     "tools": {
       "components": [
         {
@@ -49,7 +49,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "20dfd55971021528f888c9467472bfd2d7ca70732c5ef8b364ab22cd67aad4f1"
+          "content": "bd176ca7da426b8f13faf3ca84187d8a073ae4c28b479bd21bb7a8c37e5ba660"
         }
       ],
       "components": [

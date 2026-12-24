@@ -2,9 +2,9 @@
 
 **Verdict: PASS**
 
-- Commit: `25a4f8da89813f0e161db1593cdbd47167574f9c`
+- Commit: `ca376582fc8ff7d176e2e594c31d0e1c5db04185`
 - Apty version: 1.0.0
-- Generated: 2026-12-16T08:46:03.720Z
+- Generated: 2026-12-24T12:50:28.555Z
 - Tools: ndk 27.1.12297006; build-tools 37.0.0; javac javac 17.0.21.1; node v24.21.0
 - Release-strict (EXPIRES release entries enforced): yes
 
@@ -12,7 +12,7 @@
 
 | Artifact | SHA-256 | Size (bytes) |
 | --- | --- | --- |
-| sdk | 20dfd55971021528f888c9467472bfd2d7ca70732c5ef8b364ab22cd67aad4f1 | 2117403 |
+| sdk | bd176ca7da426b8f13faf3ca84187d8a073ae4c28b479bd21bb7a8c37e5ba660 | 2117478 |
 | core | fca611377249da65f27f5d0dbafcdb87e878e3745712c8da613df20e34b4ba16 | 243329 |
 
 ## Summary
@@ -477,7 +477,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- R8 dry run (keep only Apty's public API, plus every consumer rule): 1018 classes survive, 967340 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
+- R8 dry run (keep only Apty's public API, plus every consumer rule): 1018 classes survive, 967428 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
 
 ### Allowed, with reasons
 
@@ -508,8 +508,8 @@ Result: **PASS**
 
 | Message |
 | --- |
-| Info in /tmp/tmp.EIqmvEPcch/r8/rules/05.pro at line 10, column 1: |
-| Info in /tmp/tmp.EIqmvEPcch/r8/rules/05.pro at line 11, column 1: |
+| Info in /tmp/tmp.bq9DveWnhu/r8/rules/05.pro at line 10, column 1: |
+| Info in /tmp/tmp.bq9DveWnhu/r8/rules/05.pro at line 11, column 1: |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
@@ -579,13 +579,13 @@ Result: **PASS**
 
 | Measure | Bytes | Budget (bytes) | Delta |
 | --- | --- | --- | --- |
-| aarSdk | 2117403 | 2269184 | -151781 |
+| aarSdk | 2117478 | 2269184 | -151706 |
 | aarCore | 243329 | 262144 | -18815 |
 | nativePerAbi | 1751400 | 1927168 | -175768 |
 | runtimeJs | 925406 | 1028096 | -102690 |
-| dexOurs | 1434428 | 1519616 | -85188 |
-| dexMinified | 967340 | 1037312 | -69972 |
-| installDeltaPerAbi | 3644146 | 3992576 | -348430 |
+| dexOurs | 1434520 | 1519616 | -85096 |
+| dexMinified | 967428 | 1037312 | -69884 |
+| installDeltaPerAbi | 3644234 | 3992576 | -348342 |
 
 ## How to reproduce
 

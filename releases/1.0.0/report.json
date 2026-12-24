@@ -2,8 +2,8 @@
   "verdict": "PASS",
   "complete": true,
   "passed": true,
-  "generatedAt": "2026-12-16T08:46:03.720Z",
-  "commit": "25a4f8da89813f0e161db1593cdbd47167574f9c",
+  "generatedAt": "2026-12-24T12:50:28.555Z",
+  "commit": "ca376582fc8ff7d176e2e594c31d0e1c5db04185",
   "aptyVersion": "1.0.0",
   "releaseStrict": true,
   "command": "scripts/release-checks/check-release-artifacts.sh --aar sdk/build/outputs/aar/sdk-release.aar --aar ../core-android/build/outputs/aar/core-release.aar --report /home/runner/work/_temp/release-checks --release-strict",
@@ -17,8 +17,8 @@
     {
       "name": "sdk",
       "file": "sdk/build/outputs/aar/sdk-release.aar",
-      "sha256": "20dfd55971021528f888c9467472bfd2d7ca70732c5ef8b364ab22cd67aad4f1",
-      "size": 2117403
+      "sha256": "bd176ca7da426b8f13faf3ca84187d8a073ae4c28b479bd21bb7a8c37e5ba660",
+      "size": 2117478
     },
     {
       "name": "core",
@@ -2084,7 +2084,7 @@
         }
       ],
       "notes": [
-        "R8 dry run (keep only Apty's public API, plus every consumer rule): 1018 classes survive, 967340 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name."
+        "R8 dry run (keep only Apty's public API, plus every consumer rule): 1018 classes survive, 967428 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name."
       ],
       "data": {
         "tables": [
@@ -2140,10 +2140,10 @@
             ],
             "rows": [
               [
-                "Info in /tmp/tmp.EIqmvEPcch/r8/rules/05.pro at line 10, column 1:"
+                "Info in /tmp/tmp.bq9DveWnhu/r8/rules/05.pro at line 10, column 1:"
               ],
               [
-                "Info in /tmp/tmp.EIqmvEPcch/r8/rules/05.pro at line 11, column 1:"
+                "Info in /tmp/tmp.bq9DveWnhu/r8/rules/05.pro at line 11, column 1:"
               ],
               [
                 "Warning: Resource 'META-INF/versions/9/module-info.class' already exists."
@@ -2160,7 +2160,7 @@
             ]
           }
         ],
-        "dexMinifiedBytes": 967340
+        "dexMinifiedBytes": 967428
       }
     },
     {
@@ -2403,9 +2403,9 @@
             "rows": [
               [
                 "aarSdk",
-                2117403,
+                2117478,
                 2269184,
-                "-151781"
+                "-151706"
               ],
               [
                 "aarCore",
@@ -2427,21 +2427,21 @@
               ],
               [
                 "dexOurs",
-                1434428,
+                1434520,
                 1519616,
-                "-85188"
+                "-85096"
               ],
               [
                 "dexMinified",
-                967340,
+                967428,
                 1037312,
-                "-69972"
+                "-69884"
               ],
               [
                 "installDeltaPerAbi",
-                3644146,
+                3644234,
                 3992576,
-                "-348430"
+                "-348342"
               ]
             ]
           }
