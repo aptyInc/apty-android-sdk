@@ -2,9 +2,9 @@
 
 **Verdict: PASS**
 
-- Commit: `13f90d82a3d7aa40bdb1ec20c7a0204ca3b2aa8d`
+- Commit: `c957dc557878c33b60d6aab782b458befc2900e5`
 - Apty version: 1.0.0
-- Generated: 2026-12-28T13:21:19.186Z
+- Generated: 2026-12-30T09:01:52.159Z
 - Tools: ndk 27.1.12297006; build-tools 37.0.0; javac javac 17.0.21.1; node v24.21.0
 - Release-strict (EXPIRES release entries enforced): yes
 
@@ -12,8 +12,8 @@
 
 | Artifact | SHA-256 | Size (bytes) |
 | --- | --- | --- |
-| sdk | e8d0b1bd86882af87d736c4b1f08973e64199450844da82c1703317c78c2b394 | 2118168 |
-| core | fca611377249da65f27f5d0dbafcdb87e878e3745712c8da613df20e34b4ba16 | 243329 |
+| sdk | 66c6168de62da28ba1acc1182b3a826eba59a39e38b89049b0032d755a35b9ff | 2123802 |
+| core | 866e4520b26cdf026eb7569063b87988c2b80d56aabd28e04857b24db70a5ed7 | 252608 |
 
 ## Summary
 
@@ -161,6 +161,9 @@ Result: **PASS**
 | core | ai.apty.core.ElementCapability | public static final void write$Self$core(ai.apty.core.ElementCapability, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.FieldValueReader | public final java.lang.String read$core(android.view.View); |
 | core | ai.apty.core.HierarchySerializer | public final boolean isGenerated$core(int); |
+| core | ai.apty.core.InputObserver | public final kotlin.jvm.functions.Function1<android.view.View, java.lang.Boolean> getKeyboardShown$core(); |
+| core | ai.apty.core.InputObserver | public final void setKeyboardShown$core(kotlin.jvm.functions.Function1<? super android.view.View, java.lang.Boolean>); |
+| core | ai.apty.core.InputObserver | public final void focusChanged$core(android.view.View); |
 | core | ai.apty.core.NodeState | public static final void write$Self$core(ai.apty.core.NodeState, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.Rect | public static final void write$Self$core(ai.apty.core.Rect, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
 | core | ai.apty.core.ScrollState | public static final void write$Self$core(ai.apty.core.ScrollState, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor); |
@@ -169,6 +172,8 @@ Result: **PASS**
 | core | ai.apty.core.ValueChangeObserver$Companion | public final java.lang.String valueToken$core(android.view.View, java.lang.Integer); |
 | core | ai.apty.core.VirtualNodes | public final ai.apty.core.VirtualNodes$Descent children$core(android.view.View, java.lang.String, int[], java.lang.Long); |
 | core | ai.apty.core.VirtualNodes | public final ai.apty.core.VirtualNodes$FieldProbe focusedField$core(android.view.View, java.lang.Integer, int); |
+| core | ai.apty.core.VirtualNodes | public final ai.apty.core.VirtualNodes$ValueReading valueControlAt$core(android.view.View, int, int); |
+| core | ai.apty.core.VirtualNodes | public final ai.apty.core.VirtualNodes$ValueReading valueControl$core(android.view.View, int); |
 | core | ai.apty.core.VirtualNodes | public final java.util.Set<java.lang.String> getComposeHostClassNames$core(); |
 | core | ai.apty.core.VirtualNodes | public final ai.apty.core.ComposeIdScanner getScanner$core(); |
 | core | ai.apty.core.VirtualNodes | public final ai.apty.core.ComposeIdScanner replaceScanner$core(ai.apty.core.ComposeIdScanner); |
@@ -413,7 +418,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- Bundled runtime: assets/runtime-native.js, 927588 bytes, SHA-256 0e05dd087e9a2419d91fd815b0ad50e59f506bb757495d0a40486d48a7fb6bc5.
+- Bundled runtime: assets/runtime-native.js, 934305 bytes, SHA-256 59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54.
 - It equals sdk/src/main/assets/runtime-native.js in this tree.
 - Debug-only behaviour (DebugMirror, local http) follows the host app's FLAG_DEBUGGABLE (AptyDependencies.live); the tests below prove it, and the gate checks they still exist.
 
@@ -442,7 +447,7 @@ Result: **PASS**
 
 | Artifact | Path | Size (bytes) | SHA-256 |
 | --- | --- | --- | --- |
-| sdk | assets/runtime-native.js | 927588 | 0e05dd087e9a2419d91fd815b0ad50e59f506bb757495d0a40486d48a7fb6bc5 |
+| sdk | assets/runtime-native.js | 934305 | 59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54 |
 
 ### Resources
 
@@ -477,7 +482,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- R8 dry run (keep only Apty's public API, plus every consumer rule): 1018 classes survive, 967428 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
+- R8 dry run (keep only Apty's public API, plus every consumer rule): 1025 classes survive, 973644 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name.
 
 ### Allowed, with reasons
 
@@ -508,8 +513,8 @@ Result: **PASS**
 
 | Message |
 | --- |
-| Info in /tmp/tmp.FtYA04PCpe/r8/rules/05.pro at line 10, column 1: |
-| Info in /tmp/tmp.FtYA04PCpe/r8/rules/05.pro at line 11, column 1: |
+| Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 10, column 1: |
+| Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 11, column 1: |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
@@ -573,19 +578,19 @@ Result: **PASS**
 Result: **PASS**
 
 - dexMinified includes the R stand-in classes generated from R.txt (a host app has them too); installDeltaPerAbi counts AAR assets, not jar resources such as OkHttp's publicsuffixes.gz (a few tens of KB).
-- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 927588 B.
+- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 934305 B.
 
 ### Sizes against budget
 
 | Measure | Bytes | Budget (bytes) | Delta |
 | --- | --- | --- | --- |
-| aarSdk | 2118168 | 2269184 | -151016 |
-| aarCore | 243329 | 262144 | -18815 |
+| aarSdk | 2123802 | 2269184 | -145382 |
+| aarCore | 252608 | 262144 | -9536 |
 | nativePerAbi | 1751400 | 1927168 | -175768 |
-| runtimeJs | 927588 | 1028096 | -100508 |
-| dexOurs | 1434520 | 1519616 | -85096 |
-| dexMinified | 967428 | 1037312 | -69884 |
-| installDeltaPerAbi | 3646416 | 3992576 | -346160 |
+| runtimeJs | 934305 | 1028096 | -93791 |
+| dexOurs | 1447208 | 1519616 | -72408 |
+| dexMinified | 973644 | 1037312 | -63668 |
+| installDeltaPerAbi | 3659349 | 3992576 | -333227 |
 
 ## How to reproduce
 

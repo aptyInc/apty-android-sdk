@@ -2,8 +2,8 @@
   "verdict": "PASS",
   "complete": true,
   "passed": true,
-  "generatedAt": "2026-12-28T13:21:19.186Z",
-  "commit": "13f90d82a3d7aa40bdb1ec20c7a0204ca3b2aa8d",
+  "generatedAt": "2026-12-30T09:01:52.159Z",
+  "commit": "c957dc557878c33b60d6aab782b458befc2900e5",
   "aptyVersion": "1.0.0",
   "releaseStrict": true,
   "command": "scripts/release-checks/check-release-artifacts.sh --aar sdk/build/outputs/aar/sdk-release.aar --aar ../core-android/build/outputs/aar/core-release.aar --report /home/runner/work/_temp/release-checks --release-strict",
@@ -17,14 +17,14 @@
     {
       "name": "sdk",
       "file": "sdk/build/outputs/aar/sdk-release.aar",
-      "sha256": "e8d0b1bd86882af87d736c4b1f08973e64199450844da82c1703317c78c2b394",
-      "size": 2118168
+      "sha256": "66c6168de62da28ba1acc1182b3a826eba59a39e38b89049b0032d755a35b9ff",
+      "size": 2123802
     },
     {
       "name": "core",
       "file": "../core-android/build/outputs/aar/core-release.aar",
-      "sha256": "fca611377249da65f27f5d0dbafcdb87e878e3745712c8da613df20e34b4ba16",
-      "size": 243329
+      "sha256": "866e4520b26cdf026eb7569063b87988c2b80d56aabd28e04857b24db70a5ed7",
+      "size": 252608
     }
   ],
   "incomplete": [],
@@ -670,6 +670,21 @@
               ],
               [
                 "core",
+                "ai.apty.core.InputObserver",
+                "public final kotlin.jvm.functions.Function1<android.view.View, java.lang.Boolean> getKeyboardShown$core();"
+              ],
+              [
+                "core",
+                "ai.apty.core.InputObserver",
+                "public final void setKeyboardShown$core(kotlin.jvm.functions.Function1<? super android.view.View, java.lang.Boolean>);"
+              ],
+              [
+                "core",
+                "ai.apty.core.InputObserver",
+                "public final void focusChanged$core(android.view.View);"
+              ],
+              [
+                "core",
                 "ai.apty.core.NodeState",
                 "public static final void write$Self$core(ai.apty.core.NodeState, kotlinx.serialization.encoding.CompositeEncoder, kotlinx.serialization.descriptors.SerialDescriptor);"
               ],
@@ -707,6 +722,16 @@
                 "core",
                 "ai.apty.core.VirtualNodes",
                 "public final ai.apty.core.VirtualNodes$FieldProbe focusedField$core(android.view.View, java.lang.Integer, int);"
+              ],
+              [
+                "core",
+                "ai.apty.core.VirtualNodes",
+                "public final ai.apty.core.VirtualNodes$ValueReading valueControlAt$core(android.view.View, int, int);"
+              ],
+              [
+                "core",
+                "ai.apty.core.VirtualNodes",
+                "public final ai.apty.core.VirtualNodes$ValueReading valueControl$core(android.view.View, int);"
               ],
               [
                 "core",
@@ -1899,7 +1924,7 @@
         }
       ],
       "notes": [
-        "Bundled runtime: assets/runtime-native.js, 927588 bytes, SHA-256 0e05dd087e9a2419d91fd815b0ad50e59f506bb757495d0a40486d48a7fb6bc5.",
+        "Bundled runtime: assets/runtime-native.js, 934305 bytes, SHA-256 59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54.",
         "It equals sdk/src/main/assets/runtime-native.js in this tree.",
         "Debug-only behaviour (DebugMirror, local http) follows the host app's FLAG_DEBUGGABLE (AptyDependencies.live); the tests below prove it, and the gate checks they still exist."
       ],
@@ -1930,8 +1955,8 @@
               [
                 "sdk",
                 "assets/runtime-native.js",
-                927588,
-                "0e05dd087e9a2419d91fd815b0ad50e59f506bb757495d0a40486d48a7fb6bc5"
+                934305,
+                "59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54"
               ]
             ]
           },
@@ -2084,7 +2109,7 @@
         }
       ],
       "notes": [
-        "R8 dry run (keep only Apty's public API, plus every consumer rule): 1018 classes survive, 967428 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name."
+        "R8 dry run (keep only Apty's public API, plus every consumer rule): 1025 classes survive, 973644 bytes of dex; 97 YogaNative natives and every JNI-looked-up class kept by name."
       ],
       "data": {
         "tables": [
@@ -2140,10 +2165,10 @@
             ],
             "rows": [
               [
-                "Info in /tmp/tmp.FtYA04PCpe/r8/rules/05.pro at line 10, column 1:"
+                "Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 10, column 1:"
               ],
               [
-                "Info in /tmp/tmp.FtYA04PCpe/r8/rules/05.pro at line 11, column 1:"
+                "Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 11, column 1:"
               ],
               [
                 "Warning: Resource 'META-INF/versions/9/module-info.class' already exists."
@@ -2160,7 +2185,7 @@
             ]
           }
         ],
-        "dexMinifiedBytes": 967428
+        "dexMinifiedBytes": 973644
       }
     },
     {
@@ -2388,7 +2413,7 @@
       "allowed": [],
       "notes": [
         "dexMinified includes the R stand-in classes generated from R.txt (a host app has them too); installDeltaPerAbi counts AAR assets, not jar resources such as OkHttp's publicsuffixes.gz (a few tens of KB).",
-        "Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 927588 B."
+        "Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 934305 B."
       ],
       "data": {
         "tables": [
@@ -2403,15 +2428,15 @@
             "rows": [
               [
                 "aarSdk",
-                2118168,
+                2123802,
                 2269184,
-                "-151016"
+                "-145382"
               ],
               [
                 "aarCore",
-                243329,
+                252608,
                 262144,
-                "-18815"
+                "-9536"
               ],
               [
                 "nativePerAbi",
@@ -2421,27 +2446,27 @@
               ],
               [
                 "runtimeJs",
-                927588,
+                934305,
                 1028096,
-                "-100508"
+                "-93791"
               ],
               [
                 "dexOurs",
-                1434520,
+                1447208,
                 1519616,
-                "-85096"
+                "-72408"
               ],
               [
                 "dexMinified",
-                967428,
+                973644,
                 1037312,
-                "-69884"
+                "-63668"
               ],
               [
                 "installDeltaPerAbi",
-                3646416,
+                3659349,
                 3992576,
-                "-346160"
+                "-333227"
               ]
             ]
           }
