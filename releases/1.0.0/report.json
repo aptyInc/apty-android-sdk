@@ -2,8 +2,8 @@
   "verdict": "PASS",
   "complete": true,
   "passed": true,
-  "generatedAt": "2026-12-30T09:01:52.159Z",
-  "commit": "c957dc557878c33b60d6aab782b458befc2900e5",
+  "generatedAt": "2026-12-31T14:10:41.488Z",
+  "commit": "8ca73791531ec4ac561198aec980a2c74adaf57b",
   "aptyVersion": "1.0.0",
   "releaseStrict": true,
   "command": "scripts/release-checks/check-release-artifacts.sh --aar sdk/build/outputs/aar/sdk-release.aar --aar ../core-android/build/outputs/aar/core-release.aar --report /home/runner/work/_temp/release-checks --release-strict",
@@ -17,8 +17,8 @@
     {
       "name": "sdk",
       "file": "sdk/build/outputs/aar/sdk-release.aar",
-      "sha256": "66c6168de62da28ba1acc1182b3a826eba59a39e38b89049b0032d755a35b9ff",
-      "size": 2123802
+      "sha256": "c45e5d71433588df5ad1c6974fc8fc3de4317f500059a32bdc4f73c679ee3ba9",
+      "size": 2142009
     },
     {
       "name": "core",
@@ -1924,7 +1924,7 @@
         }
       ],
       "notes": [
-        "Bundled runtime: assets/runtime-native.js, 934305 bytes, SHA-256 59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54.",
+        "Bundled runtime: assets/runtime-native.js, 959586 bytes, SHA-256 a755ba0932decc2208e9c0ef4fc9a63a7a3eaa5f43843d541864315e4c3ca393.",
         "It equals sdk/src/main/assets/runtime-native.js in this tree.",
         "Debug-only behaviour (DebugMirror, local http) follows the host app's FLAG_DEBUGGABLE (AptyDependencies.live); the tests below prove it, and the gate checks they still exist."
       ],
@@ -1955,8 +1955,8 @@
               [
                 "sdk",
                 "assets/runtime-native.js",
-                934305,
-                "59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54"
+                959586,
+                "a755ba0932decc2208e9c0ef4fc9a63a7a3eaa5f43843d541864315e4c3ca393"
               ]
             ]
           },
@@ -2165,10 +2165,10 @@
             ],
             "rows": [
               [
-                "Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 10, column 1:"
+                "Info in /tmp/tmp.hPTZpzgFsl/r8/rules/05.pro at line 10, column 1:"
               ],
               [
-                "Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 11, column 1:"
+                "Info in /tmp/tmp.hPTZpzgFsl/r8/rules/05.pro at line 11, column 1:"
               ],
               [
                 "Warning: Resource 'META-INF/versions/9/module-info.class' already exists."
@@ -2413,7 +2413,7 @@
       "allowed": [],
       "notes": [
         "dexMinified includes the R stand-in classes generated from R.txt (a host app has them too); installDeltaPerAbi counts AAR assets, not jar resources such as OkHttp's publicsuffixes.gz (a few tens of KB).",
-        "Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 934305 B."
+        "Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 959586 B."
       ],
       "data": {
         "tables": [
@@ -2428,9 +2428,9 @@
             "rows": [
               [
                 "aarSdk",
-                2123802,
+                2142009,
                 2269184,
-                "-145382"
+                "-127175"
               ],
               [
                 "aarCore",
@@ -2446,9 +2446,9 @@
               ],
               [
                 "runtimeJs",
-                934305,
+                959586,
                 1028096,
-                "-93791"
+                "-68510"
               ],
               [
                 "dexOurs",
@@ -2464,9 +2464,9 @@
               ],
               [
                 "installDeltaPerAbi",
-                3659349,
+                3684630,
                 3992576,
-                "-333227"
+                "-307946"
               ]
             ]
           }

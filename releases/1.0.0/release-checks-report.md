@@ -2,9 +2,9 @@
 
 **Verdict: PASS**
 
-- Commit: `c957dc557878c33b60d6aab782b458befc2900e5`
+- Commit: `8ca73791531ec4ac561198aec980a2c74adaf57b`
 - Apty version: 1.0.0
-- Generated: 2026-12-30T09:01:52.159Z
+- Generated: 2026-12-31T14:10:41.488Z
 - Tools: ndk 27.1.12297006; build-tools 37.0.0; javac javac 17.0.21.1; node v24.21.0
 - Release-strict (EXPIRES release entries enforced): yes
 
@@ -12,7 +12,7 @@
 
 | Artifact | SHA-256 | Size (bytes) |
 | --- | --- | --- |
-| sdk | 66c6168de62da28ba1acc1182b3a826eba59a39e38b89049b0032d755a35b9ff | 2123802 |
+| sdk | c45e5d71433588df5ad1c6974fc8fc3de4317f500059a32bdc4f73c679ee3ba9 | 2142009 |
 | core | 866e4520b26cdf026eb7569063b87988c2b80d56aabd28e04857b24db70a5ed7 | 252608 |
 
 ## Summary
@@ -418,7 +418,7 @@ Result: **PASS**
 
 Result: **PASS**
 
-- Bundled runtime: assets/runtime-native.js, 934305 bytes, SHA-256 59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54.
+- Bundled runtime: assets/runtime-native.js, 959586 bytes, SHA-256 a755ba0932decc2208e9c0ef4fc9a63a7a3eaa5f43843d541864315e4c3ca393.
 - It equals sdk/src/main/assets/runtime-native.js in this tree.
 - Debug-only behaviour (DebugMirror, local http) follows the host app's FLAG_DEBUGGABLE (AptyDependencies.live); the tests below prove it, and the gate checks they still exist.
 
@@ -447,7 +447,7 @@ Result: **PASS**
 
 | Artifact | Path | Size (bytes) | SHA-256 |
 | --- | --- | --- | --- |
-| sdk | assets/runtime-native.js | 934305 | 59690ea7220c4cf33a16e89eacfdda99c1b8318c2ef64f8c7f0d7916d7af8f54 |
+| sdk | assets/runtime-native.js | 959586 | a755ba0932decc2208e9c0ef4fc9a63a7a3eaa5f43843d541864315e4c3ca393 |
 
 ### Resources
 
@@ -513,8 +513,8 @@ Result: **PASS**
 
 | Message |
 | --- |
-| Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 10, column 1: |
-| Info in /tmp/tmp.VHZQeNmS45/r8/rules/05.pro at line 11, column 1: |
+| Info in /tmp/tmp.hPTZpzgFsl/r8/rules/05.pro at line 10, column 1: |
+| Info in /tmp/tmp.hPTZpzgFsl/r8/rules/05.pro at line 11, column 1: |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
 | Warning: Resource 'META-INF/versions/9/module-info.class' already exists. |
@@ -578,19 +578,19 @@ Result: **PASS**
 Result: **PASS**
 
 - dexMinified includes the R stand-in classes generated from R.txt (a host app has them too); installDeltaPerAbi counts AAR assets, not jar resources such as OkHttp's publicsuffixes.gz (a few tens of KB).
-- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 934305 B.
+- Per ABI (Yoga + QuickJS): arm64-v8a 1674176 B, armeabi-v7a 1158260 B, x86 1699960 B, x86_64 1751400 B. Assets reaching the host: 959586 B.
 
 ### Sizes against budget
 
 | Measure | Bytes | Budget (bytes) | Delta |
 | --- | --- | --- | --- |
-| aarSdk | 2123802 | 2269184 | -145382 |
+| aarSdk | 2142009 | 2269184 | -127175 |
 | aarCore | 252608 | 262144 | -9536 |
 | nativePerAbi | 1751400 | 1927168 | -175768 |
-| runtimeJs | 934305 | 1028096 | -93791 |
+| runtimeJs | 959586 | 1028096 | -68510 |
 | dexOurs | 1447208 | 1519616 | -72408 |
 | dexMinified | 973644 | 1037312 | -63668 |
-| installDeltaPerAbi | 3659349 | 3992576 | -333227 |
+| installDeltaPerAbi | 3684630 | 3992576 | -307946 |
 
 ## How to reproduce
 
